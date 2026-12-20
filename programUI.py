@@ -1084,7 +1084,7 @@ class Ui_MainWindow(object):
         self.exerciseContextList.setItemText(0, _translate("MainWindow", "Select a context"))
         self.exerciseGroupLabel.setText(_translate("MainWindow", "<html><head/><body><p align=\"center\">Group : </p></body></html>"))
         self.exerciseGroupList.setItemText(0, _translate("MainWindow", "Non-Group"))
-        self.settingsLabel.setText(_translate("MainWindow", "<html><head/><body><p align=\"center\">SETTTINGS</p></body></html>"))
+        self.settingsLabel.setText(_translate("MainWindow", "<html><head/><body><p align=\"center\">SETTINGS</p></body></html>"))
         self.exerciseStartButton.setText(_translate("MainWindow", "Start"))
         self.exerciseLabel.setText(_translate("MainWindow", "<html><head/><body><p align=\"center\">EXERCISE</p></body></html>"))
         self.exerciseWordLabel.setText(_translate("MainWindow", "Word : "))
