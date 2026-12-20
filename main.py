@@ -6,8 +6,12 @@ from programUI import Ui_MainWindow
 import pandas as pd
 import random
 
-# CSV dosyaları her zaman bu dosyanın yanında aranır (program nereden başlatılırsa başlatılsın)
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+# CSV dosyaları her zaman programın yanında aranır (program nereden başlatılırsa başlatılsın).
+# Exe olarak çalışırken (PyInstaller) exe dosyasının bulunduğu klasör kullanılır.
+if getattr(sys, "frozen", False):
+    BASE_DIR = os.path.dirname(os.path.abspath(sys.executable))
+else:
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 WORD_COLUMNS = ["Id","Language","Type","Foreign word","Translated word","Description","Chosen word","Group"]
 LANGUAGE_COLUMNS = ["Id","Language"]
